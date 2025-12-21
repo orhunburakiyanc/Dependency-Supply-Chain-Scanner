@@ -1,4 +1,4 @@
-# Dependency & Supply Chain Vulnerability Scanner 🛡️
+# Dependency & Supply Chain Vulnerability Scanner
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
 ![OWASP](https://img.shields.io/badge/OWASP-A06%3A2021-red)
